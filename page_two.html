@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Recipe — Ube-Pandan Coconut Cookies</title>
+    <link rel="stylesheet" href="page_style.css">
+    <style>
+        .ingredients-with-sidebar {
+            display: grid;
+            grid-template-columns: 1fr 280px;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .ingredients-sidebar img {
+            width: 100%;
+            height: 100%;
+            min-height: 320px;
+            max-height: 520px;
+            object-fit: cover;
+            border-radius: 6px;
+            border: 1px solid var(--light-border);
+            display: block;
+            position: sticky;
+            top: 80px;
+        }
+
+        @media (max-width: 700px) {
+            .ingredients-with-sidebar {
+                grid-template-columns: 1fr;
+            }
+
+            .ingredients-sidebar img {
+                position: static;
+                min-height: 220px;
+                max-height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index_hw7.html" class="nav-brand">Selen's Baking Corner</a>
+        <ul class="nav-links">
+            <li><a href="index_hw7.html">Home</a></li>
+            <li><a href="page_two.html" class="active">The Recipe</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-wrapper">
+
+        <header class="recipe-hero">
+            <h1>
+                <span class="ube-word">Ube</span>-<span class="pandan-word">Pandan</span> Coconut Cookies
+            </h1>
+            <p class="hero-subtitle">Soft, chewy, and swirled — a fusion of two classic Southeast Asian flavors in one cookie.</p>
+            <div class="recipe-meta">
+                <span class="meta-pill">Prep: 20 min</span>
+                <span class="meta-pill">Chill: 1 hr</span>
+                <span class="meta-pill">Bake: 10–15 min</span>
+                <span class="meta-pill">Yield: ~16 cookies</span>
+            </div>
+        </header>
+
+        <section aria-label="Ingredients">
+            <h2 class="section-heading">Ingredients</h2>
+
+            <div class="ingredients-with-sidebar">
+
+                <div class="ingredients-content">
+                    <div class="shared-block">
+                        <h3>Base Dough <em style="font-size:13px; font-weight:300; color:var(--medium-gray);">(make two separate batches — one ube, one pandan)</em></h3>
+                        <ul>
+                            <li>384g all-purpose flour</li>
+                            <li>2 tsp baking powder</li>
+                            <li>½ tsp baking soda</li>
+                            <li>½ tsp salt</li>
+                            <li>200g granulated sugar</li>
+                            <li>227g unsalted butter, room temperature</li>
+                            <li>2 large eggs</li>
+                            <li>100g unsweetened coconut flakes, chopped</li>
+                        </ul>
+                    </div>
+
+                    <div class="recipe-split" style="margin-top: 0;">
+                        <div class="recipe-card">
+                            <div class="recipe-card-header ube">🟣 Ube Batch</div>
+                            <div class="recipe-card-body">
+                                <ul>
+                                    <li>2 tsp ube extract</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="recipe-card">
+                            <div class="recipe-card-header pandan">🟢 Pandan Batch</div>
+                            <div class="recipe-card-body">
+                                <ul>
+                                    <li>2 tsp pandan extract</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ingredients-sidebar">
+                    <img
+                        src="https://postimg.cc/LhCjPJXt"
+                        alt="Ube-Pandan Coconut Cookies"
+                    />
+                </div>
+
+            </div>
+        </section>
+
+        <section class="instructions" aria-label="Instructions" style="margin-top: 48px;">
+            <h2 class="section-heading">Instructions</h2>
+            <ol>
+                <li>
+                    <strong>Cream butter &amp; sugar.</strong>
+                    Beat the butter and granulated sugar together until light and fluffy, about 3–5 minutes. Repeat this step for each batch separately.
+                </li>
+                <li>
+                    <strong>Add eggs &amp; extract.</strong>
+                    To your first bowl add the eggs and ube extract; to the second bowl add eggs and pandan extract. Mix each until well combined and evenly colored.
+                </li>
+                <li>
+                    <strong>Mix dry ingredients.</strong>
+                    In a separate bowl, sift together the flour, baking powder, baking soda, and salt. Add the coconut flakes and stir to distribute. Use this same dry mix for both batches.
+                </li>
+                <li>
+                    <strong>Combine wet and dry.</strong>
+                    With the mixer on low, gradually add the dry ingredients into each wet bowl a little at a time. Mix just until combined — do not overmix.
+                </li>
+                <li>
+                    <strong>Portion &amp; swirl.</strong>
+                    Scoop out ¼ tablespoon of ube dough and ¼ tablespoon of pandan dough. Press them together and gently roll into a single ball, creating a swirled purple-green cookie. Place on a parchment-lined baking sheet.
+                </li>
+                <li>
+                    <strong>Chill.</strong>
+                    Cover the tray and refrigerate for at least 1 hour. This prevents spreading and deepens the flavor.
+                </li>
+                <li>
+                    <strong>Bake at 350°F (175°C).</strong>
+                    Bake for 10–15 minutes, just until the edges are set. The centers should look slightly underdone — they firm up as they cool. Do not overbake.
+                </li>
+                <li>
+                    <strong>Cool &amp; serve.</strong>
+                    Let cookies rest on the baking sheet for 5 minutes, then transfer to a wire rack to cool completely. Enjoy!
+                </li>
+            </ol>
+        </section>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="index_hw7.html" class="btn btn-secondary">← Back to Home</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Selen Tasatmaz &nbsp;·&nbsp; Northeastern University, DS/Econ &nbsp;·&nbsp;
+        Recipe inspiration: <a href="https://jeanelleats.com/ube-coconut-cookies/" target="_blank" rel="noopener">Ube Coconut Cookies</a>
+        &amp; <a href="https://jeanelleats.com/pandan-cookies/" target="_blank" rel="noopener">Pandan Cookies</a> by Jeanelleats</p>
+    </footer>
+
+</body>
+</html>

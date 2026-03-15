@@ -1,0 +1,17 @@
+h1 {
+    text-align: center;
+}
+
+img {
+    width: 550px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+#main {
+    width: 400px;
+    margin: 0 auto;
+    color: pink;
+}
